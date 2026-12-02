@@ -23,3 +23,24 @@ The Hospital Management System is designed to simplify hospital operations by al
 
 ## Team
 Hospital Management System Project Team
+
+
+
+
+
+
+## Patient Registration Module
+
+This module allows patients to register in the hospital system.
+
+### Features
+- Patient name
+- Age
+- Gender
+- Contact number
+- Address
+- Patient information validation
+
+### Expected Result
+Patients can register successfully, and their information can be stored securely.
+
